@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Kotlin Rooms</string>
+
+    <string name="todo_list_title">Yapılacaklar Listesi</string>
+    <string name="todo_input_label">Yapılacak</string>
+    <string name="add_todo">Ekle</string>
+    <string name="delete_todo">Sil</string>
+
+    <string name="empty_todo_title">Henüz yapılacak yok</string>
+    <string name="empty_todo_description">İlk yapılacağını ekleyerek başlayabilirsin.</string>
+</resources>
